@@ -12,7 +12,7 @@ In order to create a new Gutenberg Block you can still use the already familiar 
 use Carbon_Fields\Block;
 use Carbon_Fields\Field;
 
-Block::make( __( 'My Shiny Gutenberg Block' ) )
+Block::make( 'my-shiny-gutenberg-block-id', __( 'My Shiny Gutenberg Block' ) )
 	->add_fields( array(
 		Field::make( 'text', 'heading', __( 'Block Heading' ) ),
 		Field::make( 'image', 'image', __( 'Block Image' ) ),
