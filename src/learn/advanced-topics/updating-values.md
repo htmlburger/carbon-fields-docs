@@ -2,7 +2,7 @@
 
 Carbon Fields allow you to update field values programatically through the set of `carbon_set_{container_type}( [$id,] $field_name, $value )` functions.
 
-__Note:__ when referring to fields you use a ___Field Name Pattern___ - more information can be found in the Field Name Patterns documentation page.
+__Note:__ when referring to fields you use a ___Field Name Pattern___ - more information can be found in the [Field Name Patterns](/learn/advanced-topics/field-name-patterns.html) documentation page.
 
 ##### Example 1
 
